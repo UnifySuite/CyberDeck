@@ -1,11 +1,11 @@
 # core/theme.py
-# Definiciones globales de ventana, tipografía y paleta de colores Dark / Cyberpunk para MediaHub
+# Definiciones globales de ventana, tipografía y paleta de colores Dark / Cyberpunk para UnifySuite
 
 WINDOW_WIDTH = 960
 WINDOW_HEIGHT = 640
 FPS = 60
 
-# Paleta Cyberpunk / MediaHub Dark
+# Paleta Cyberpunk / UnifySuite Dark
 COLOR_BG = (13, 17, 23)
 COLOR_PANEL = (22, 27, 34)
 COLOR_PANEL_ALT = (17, 21, 28)
@@ -18,7 +18,7 @@ COLOR_CYAN = (0, 240, 255)          # Cables activos / Cyber UI
 COLOR_GREEN = (57, 211, 83)         # Acceso concedido / Fuente
 COLOR_MAGENTA = (255, 60, 120)      # Objetivo / Alertas / Error
 COLOR_YELLOW = (235, 179, 56)       # Secuencias y advertencias
-COLOR_ACCENT = (88, 166, 255)       # MediaHub Blue
+COLOR_ACCENT = (88, 166, 255)       # UnifySuite Blue
 
 # Textos
 COLOR_TEXT = (240, 246, 252)

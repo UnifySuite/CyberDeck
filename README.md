@@ -1,6 +1,6 @@
-# CyberDeck - MediaHub Cyber Suite ⚡
+# CyberDeck - UnifySuite Cyber Suite ⚡
 
-**CyberDeck** es una suite de minijuegos y puzzles temáticos de hackeo/ciberseguridad para el ecosistema **MediaHub**, desarrollada íntegramente en **Python & Pygame** con síntesis procedimental de sonido (sin dependencias de archivos de audio externos).
+**CyberDeck** es una suite de minijuegos y puzzles temáticos de hackeo/ciberseguridad para el ecosistema **UnifySuite**, desarrollada íntegramente en **Python & Pygame** con síntesis procedimental de sonido (sin dependencias de archivos de audio externos).
 
 ## 🎮 Módulos de Puzzles Incluidos
 

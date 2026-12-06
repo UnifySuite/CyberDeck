@@ -1,8 +1,8 @@
-﻿; Script de Inno Setup para CyberDeck (Media Hub)
+﻿; Script de Inno Setup para CyberDeck (UnifySuite)
 #define MyAppName "CyberDeck"
 #define MyAppVersion "1.0.0"
-#define MyAppPublisher "Media Hub (Alan Dave)"
-#define MyAppURL "https://github.com/Media-Hub-Site/CyberDeck"
+#define MyAppPublisher "UnifySuite (Alan Dave)"
+#define MyAppURL "https://github.com/UnifySuite/CyberDeck"
 #define MyAppExeName "CyberDeck.exe"
 
 [Setup]

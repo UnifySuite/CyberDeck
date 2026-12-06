@@ -1,5 +1,5 @@
 # main.py
-# Launcher & Hub principal de CYBERDECK para MediaHub
+# Launcher & Hub principal de CYBERDECK para UnifySuite
 import sys
 import os
 
@@ -25,7 +25,7 @@ class CyberDeckLauncher:
         pygame.init()
         pygame.font.init()
         self.screen = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-        pygame.display.set_caption("CyberDeck - MediaHub Cyber Suite")
+        pygame.display.set_caption("CyberDeck - UnifySuite Cyber Suite")
         self.clock = pygame.time.Clock()
         self.sounds = SoundEngine.get_instance()
 
@@ -192,7 +192,7 @@ class CyberDeckLauncher:
         self.screen.blit(tag_status, (65, 48))
 
         brand = self.font_brand.render("CYBERDECK", True, COLOR_CYAN)
-        sub_brand = self.font_body.render("SUITE DE HACKEO Y PUZZLES // MEDIAHUB", True, COLOR_TEXT_MUTED)
+        sub_brand = self.font_body.render("SUITE DE HACKEO Y PUZZLES // UNIFYSUITE", True, COLOR_TEXT_MUTED)
         self.screen.blit(brand, (65, 70))
         self.screen.blit(sub_brand, (270, 82))
 
@@ -246,7 +246,7 @@ class CyberDeckLauncher:
             self.screen.blit(btn_lbl, btn_lbl.get_rect(center=btn_rect.center))
 
         # Footer informativo
-        footer = self.font_body.render("MediaHub Ecosistema  •  Usa [ESC] para salir o volver al menú  •  [M] para alternar audio", True, COLOR_TEXT_DARK)
+        footer = self.font_body.render("UnifySuite Ecosistema  •  Usa [ESC] para salir o volver al menú  •  [M] para alternar audio", True, COLOR_TEXT_DARK)
         self.screen.blit(footer, footer.get_rect(center=(WINDOW_WIDTH // 2, WINDOW_HEIGHT - 25)))
 
 if __name__ == "__main__":
